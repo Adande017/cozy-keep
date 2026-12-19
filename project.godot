@@ -1,0 +1,23 @@
+[config]
+
+name="Cozy Keep"
+main_scene="res://scenes/Main.tscn"
+
+editor/main_running_scene="res://scenes/Main.tscn"
+
+[autoload]
+
+GameManager="res://scripts/game_manager.gd"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+
+[display]
+
+window/videos/mode=2
+window/videos/stretching/mode=2
+window/videos/stretching/aspect=1
+window/videos/width=1280
+window/videos/height=720
+window/title="Cozy Keep"

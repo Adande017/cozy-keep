@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="9c0d1e2f3a4b5c6d"]
+
+[ext_resource type="Script" path="res://scripts/player.gd" uid="a0d1e2f3a4b5c6d7"]
+
+[ext_resource type="Texture2D" path="res://assets/placeholder_player.png" uid="b1c2d3e4f5a6b7c8"]
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("a0d1e2f3a4b5c6d7")
+position = Vector2(640, 360)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("b1c2d3e4f5a6b7c8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("c2d3e4f5a6b7c8d9")
+position = Vector2(0, 0)
+
+[node name="InteractionArea2D" type="Area2D" parent="."]
+monitorable = true
+monitoring = true
+
+[node name="InteractionArea2D/CollisionShape2D" type="CollisionShape2D" parent="InteractionArea2D"]
+shape = SubResource("d3e4f5a6b7c8d9e0")
+
+[sub_resource type="CircleShape2D" id="c2d3e4f5a6b7c8d9"]
+radius = 12.0
+
+[sub_resource type="CircleShape2D" id="d3e4f5a6b7c8d9e0"]
+radius = 36.0

@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="6f7a8b9c0d1e2f3a"]
+
+[ext_resource type="Script" path="res://scripts/crop.gd" uid="7a8b9c0d1e2f3a4b"]
+
+[ext_resource type="Texture2D" path="res://assets/placeholder_crop.png" uid="8b9c0d1e2f3a4b5c"]
+
+[node name="Crop" type="Node2D"]
+script = ExtResource("7a8b9c0d1e2f3a4b")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("8b9c0d1e2f3a4b5c")
